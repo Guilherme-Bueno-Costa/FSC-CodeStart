@@ -1,0 +1,53 @@
+@charset "UTF-8";
+
+@media (max-width: 1024px) {
+  .general-container {
+    align-items: flex-start;
+  }
+
+  .submit-btn {
+    padding: 8px;
+    border-radius: 4px;
+  }
+
+  /* Form */
+  .form-container h2 {
+    padding: 16px 16px 0 16px;
+    border-radius: 8px 8px 0 0;
+    font-size: 1.5rem;
+  }
+
+  .form-container form {
+    padding: 12px 16px 16px 16px;
+    border-radius: 0 0 8px 8px;
+    width: 320px;
+  }
+
+  .form-container .form-row {
+    font-size: 0.875rem;
+  }
+
+  .form-row .form-input input {
+    padding: 8px;
+    border-radius: 4px;
+  }
+
+  .form-row .form-input input:focus {
+    outline: 1px solid rgb(49, 156, 161);
+  }
+
+  /* Confirmation page */
+  .confirmation-page {
+    width: 320px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    gap: 12px;
+    border-radius: 8px;
+  }
+
+  .confirmation-page h2 {
+    font-size: 1.25rem;
+  }
+}
